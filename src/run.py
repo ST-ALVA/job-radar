@@ -1,7 +1,12 @@
 import csv 
 
 import logging 
-from src.extract.greenhouse import fetch_jobs, parse_job
+from src.extract import greenhouse, lever
+
+ADAPTERS = {
+    "greenhouse": greenhouse,
+    "lever": lever,
+}
 
 def load_companies(path="companies.csv"):
     with open(path, newline="")as f:
@@ -12,15 +17,16 @@ logger = logging.getLogger(__name__)
 def run():
     results = []
     for company in load_companies():
-        if company["ats"] != "greenhouse":
+        adapter = ADAPTERS.get(company["ats"])
+        if adapter is None:
             continue
         try:
-            raw_jobs = fetch_jobs(company["slug"])
+            raw_jobs = adapter.fetch_jobs(company["slug"])
         except Exception as error:
             logger.error("Skipping %s: %s", company["company"], error)
             continue
         for raw in raw_jobs:
-            job = parse_job(raw)
+            job = adapter.parse_job(raw)
             job["company"] = company["company"]
             results.append(job)
     return results

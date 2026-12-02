@@ -1,6 +1,6 @@
 company,ats,slug,segment,region,tier
 Cloudbeds,greenhouse,cloudbeds,hospitality_tech,global,1
-AvantStay,lever,avantstay,vacation_rentals,us,1
+AvantStay,unknown,,vacation_rentals,us,1
 Adobe,unknown,,ai_tech,global,2
 Afterpay,unknown,,fintech,au,2
 Airtable,greenhouse,airtable,martech_saas,global,2
@@ -31,7 +31,7 @@ Goodway Group,greenhouse,goodwaygroup,marketing_agency,global,1
 Google,unknown,,ai_tech,global,2
 Hippocratic AI,unknown,,ai_tech,global,2
 Hostinger,unknown,,martech_saas,global,1
-Hotjar,lever,hotjar,martech_saas,global,1
+Contentsquare,lever,contentsquare,martech_saas,global,1
 Hugging Face,workable,huggingface,ai_tech,global,2
 Intuit,unknown,,fintech,global,2
 Jasper AI,unknown,,ai_tech,global,2
@@ -82,3 +82,16 @@ Wise,unknown,,fintech,global,2
 xAI,unknown,,ai_tech,global,2
 Zapier,ashby,zapier,ai_tech,global,1
 Zip Co,unknown,,fintech,au,2
+Spotify,lever,spotify,ai_tech,global,2
+Guesty,greenhouse,guesty,hospitality_tech,global,2
+Mews,greenhouse,mews,hospitality_tech,global,2
+Sonder,greenhouse,sonder,vacation_rentals,us,2
+Vacasa,greenhouse,vacasa,vacation_rentals,us,2
+GetYourGuide,greenhouse,getyourguide,travel_tech,global,2
+Airbnb,greenhouse,airbnb,travel_tech,global,2
+Hostaway,lever,hostaway,hospitality_tech,global,2
+Kasa,lever,kasa,vacation_rentals,us,2
+Despegar,lever,despegar,travel_tech,latam,2
+SiteMinder,lever,siteminder,hospitality_tech,global,2
+Hopper,lever,hopper,travel_tech,global,2
+Hostfully,workable,hostfully,hospitality_tech,global,2
