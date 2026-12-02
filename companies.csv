@@ -1,0 +1,84 @@
+company,ats,slug,segment,region,tier
+Cloudbeds,greenhouse,cloudbeds,hospitality_tech,global,1
+AvantStay,lever,avantstay,vacation_rentals,us,1
+Adobe,unknown,,ai_tech,global,2
+Afterpay,unknown,,fintech,au,2
+Airtable,greenhouse,airtable,martech_saas,global,2
+Airwallex,unknown,,fintech,au,2
+Alpaca Trading,unknown,,fintech,global,2
+Amazon,unknown,,ai_tech,global,2
+Amplitude,ashby,amplitude,martech_saas,global,2
+Anthropic,greenhouse,anthropic,ai_tech,global,1
+Apple,unknown,,ai_tech,global,2
+Atlassian,unknown,,ai_tech,global,2
+Automattic,unknown,automatticcareers,ai_tech,global,1
+Bellroy,greenhouse,bellroy,dtc_retail,global,2
+Brainlabs,unknown,,marketing_agency,global,1
+Braze,greenhouse,braze,martech_saas,global,2
+Canva,unknown,,ai_tech,global,1
+Cartesia,ashby,cartesia,ai_tech,global,2
+Conversion Kings,unknown,,marketing_agency,au,2
+CoreWeave,unknown,,ai_tech,global,2
+Croud,unknown,,marketing_agency,global,2
+Crusoe,unknown,,ai_tech,global,2
+Deel,ashby,deel,ai_tech,global,1
+Descript AI,unknown,,ai_tech,global,2
+ElevenLabs,ashby,elevenlabs,ai_tech,global,1
+Figma,greenhouse,figma,ai_tech,global,2
+FOX Agency,unknown,,marketing_agency,global,2
+GitLab,greenhouse,gitlab,ai_tech,global,1
+Goodway Group,greenhouse,goodwaygroup,marketing_agency,global,1
+Google,unknown,,ai_tech,global,2
+Hippocratic AI,unknown,,ai_tech,global,2
+Hostinger,unknown,,martech_saas,global,1
+Hotjar,lever,hotjar,martech_saas,global,1
+Hugging Face,workable,huggingface,ai_tech,global,2
+Intuit,unknown,,fintech,global,2
+Jasper AI,unknown,,ai_tech,global,2
+Jellyfish,unknown,,marketing_agency,global,2
+Kavout Analytics,unknown,,fintech,global,2
+Kearney,unknown,,consulting,global,2
+Kimi AI,unknown,,ai_tech,global,2
+KINNECT Group,unknown,,marketing_agency,au,2
+Klaviyo,greenhouse,klaviyo,martech_saas,global,2
+Lambda,unknown,,ai_tech,global,2
+Legora (Stockholm),unknown,,ai_tech,global,2
+McKinsey,unknown,,consulting,global,2
+Media.Monks,unknown,,marketing_agency,global,2
+Megaphone Marketing,unknown,,marketing_agency,global,2
+Mistral AI (Paris),unknown,,ai_tech,global,2
+Mixpanel,greenhouse,mixpanel,martech_saas,global,2
+Mutinex,unknown,,martech_saas,au,1
+Nebius (Amsterdam),unknown,,ai_tech,global,2
+Netflix,unknown,,ai_tech,global,2
+Ninja Promo,unknown,,marketing_agency,global,1
+NoGood Agency,unknown,,marketing_agency,global,2
+NotCo,unknown,,ai_tech,global,2
+Notion,ashby,notion,martech_saas,global,2
+Novo Nordisk,unknown,,pharma_health,global,2
+Nscale (UK),unknown,,ai_tech,global,2
+Numerai,unknown,,fintech,au,2
+Nvidia,unknown,,ai_tech,global,2
+OpenAI,ashby,openai,ai_tech,global,2
+Perplexity,ashby,perplexity,ai_tech,global,2
+Power Digital Marketing,unknown,,marketing_agency,global,1
+Profound,unknown,,martech_saas,global,2
+Quantium,unknown,,ai_tech,au,1
+Revolut,unknown,,fintech,global,2
+Runway,ashby,runway,ai_tech,global,2
+Sanofi,unknown,,pharma_health,global,2
+Soup Agency,unknown,,marketing_agency,au,2
+Sparro,unknown,,marketing_agency,au,2
+Sprout Social,greenhouse,sproutsocial,martech_saas,global,2
+Tesla,unknown,,ai_tech,global,2
+The Folklore Agency,unknown,,marketing_agency,global,2
+The Thoughtful Agency,unknown,,marketing_agency,au,2
+Together AI,unknown,,ai_tech,global,2
+Toptal,unknown,,ai_tech,global,1
+TwelveLabs,unknown,,ai_tech,global,2
+VML (WPP),unknown,,marketing_agency,global,2
+Web Profits,unknown,,marketing_agency,au,2
+Wise,unknown,,fintech,global,2
+xAI,unknown,,ai_tech,global,2
+Zapier,ashby,zapier,ai_tech,global,1
+Zip Co,unknown,,fintech,au,2
