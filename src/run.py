@@ -1,11 +1,12 @@
 import csv 
 
 import logging 
-from src.extract import greenhouse, lever
+from src.extract import greenhouse, lever, ashby
 
 ADAPTERS = {
     "greenhouse": greenhouse,
     "lever": lever,
+    "ashby": ashby, 
 }
 
 def load_companies(path="companies.csv"):
