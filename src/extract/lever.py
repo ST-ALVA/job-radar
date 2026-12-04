@@ -33,6 +33,7 @@ def parse_job(raw):
         "location": raw["categories"].get("location", ""), 
         "url": raw["hostedUrl"], 
         "published_at": raw["createdAt"], 
+        "is_remote": raw.get("workplaceType") == "remote", 
     }
 
 if __name__ == "__main__":

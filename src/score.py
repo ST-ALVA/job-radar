@@ -21,11 +21,11 @@ def level_ok(title):
     title = title.lower()
     return not any(word in title for word in TOO_SENIOR)
 
-def remote_ok(location):
+def remote_ok(location, is_remote=False):
     location = location.lower().strip()
-    if "remot" not in location:
+    if "remot" not in location and not is_remote:
         return False
-    if location == "remot":
+    if location in ("remote", ""):
         return True
     return any(region in location for region in REMOTE_REGIONS)
 
@@ -38,6 +38,6 @@ def mix_ok(title):
 def fit_score(job):
     return (
         level_ok(job["title"])
-        + remote_ok(job["location"])
+        + remote_ok(job["location"], job["is_remote"])
         + mix_ok(job["title"])
     )

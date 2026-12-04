@@ -45,7 +45,7 @@ if __name__ == "__main__":
     )
     jobs = run()
     print(f"{len(jobs)} jobs collected")
-    remote_jobs = [job for job in jobs if remote_ok(job["location"])]
+    remote_jobs = [job for job in jobs if remote_ok(job["location"], job["is_remote"])]
     print(f"{len(remote_jobs)} of {len(jobs)} are remote from Mexico")
     matches = [job for job in jobs if matches_title(job["title"])]
     print(f"{len(matches)} match your titles...")

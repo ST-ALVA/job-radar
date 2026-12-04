@@ -33,6 +33,7 @@ def parse_job(raw):
         "location": raw["location"]["name"], 
         "url": raw["absolute_url"], 
         "published_at": raw["first_published"], 
+        "is_remote": None, 
     }
 
 if __name__ == "__main__":
