@@ -36,14 +36,23 @@ def run():
             results.append(job)
     return results
 
-
+def dedupe(jobs):
+    merged = {}
+    for job in jobs:
+        key = (job["company"], job['title'])
+        if key in merged:
+            merged[key]["location"] += "; " + job["location"]
+            merged[key]["is_remote"] = merged[key]["is_remote"] or job["is_remote"]
+        else:
+            merged[key] = dict(job)
+    return list(merged.values())
 
 if __name__ == "__main__":
     logging.basicConfig(
         level=logging.INFO, 
         format="%(asctime)s %(levelname)s %(name)s: %(message)s",
     )
-    jobs = run()
+    jobs = dedupe(run())
     print(f"{len(jobs)} jobs collected")
     remote_jobs = [job for job in jobs if remote_ok(job["location"], job["is_remote"])]
     print(f"{len(remote_jobs)} of {len(jobs)} are remote from Mexico")

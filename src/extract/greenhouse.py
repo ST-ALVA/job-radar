@@ -1,6 +1,7 @@
 import logging
 import time
 import requests
+import html
 
 logger = logging.getLogger(__name__)
 
@@ -29,7 +30,7 @@ def fetch_jobs(slug):
 def parse_job(raw):
     return{
         "job_id": raw["id"], 
-        "title": raw["title"], 
+        "title": html.unescape(raw["title"]), 
         "location": raw["location"]["name"], 
         "url": raw["absolute_url"], 
         "published_at": raw["first_published"], 
