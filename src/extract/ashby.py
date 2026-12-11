@@ -33,7 +33,7 @@ def parse_job(raw):
         "title": html.unescape(raw["title"]), 
         "location": raw["location"], 
         "url": raw["jobUrl"], 
-        "published_at": raw["publishedAt"], 
+        "published_at": raw["publishedAt"][:10], 
         "is_remote": raw.get("isRemote", False), 
     }
 

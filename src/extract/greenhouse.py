@@ -30,10 +30,10 @@ def fetch_jobs(slug):
 def parse_job(raw):
     return{
         "job_id": raw["id"], 
-        "title": html.unescape(raw["title"]), 
+        "title": html.unescape(html.unescape(raw["title"])), 
         "location": raw["location"]["name"], 
         "url": raw["absolute_url"], 
-        "published_at": raw["first_published"], 
+        "published_at": raw["first_published"][:10], 
         "is_remote": None, 
     }
 

@@ -2,6 +2,7 @@ import logging
 import time
 import requests
 import html
+from datetime import datetime, timezone
 
 logger = logging.getLogger(__name__)
 
@@ -33,7 +34,7 @@ def parse_job(raw):
         "title": html.unescape(raw["text"]), 
         "location": raw["categories"].get("location", ""), 
         "url": raw["hostedUrl"], 
-        "published_at": raw["createdAt"], 
+        "published_at": datetime.fromtimestamp(raw["createdAt"] / 1000, tz=timezone.utc).date().isoformat(), 
         "is_remote": raw.get("workplaceType") == "remote", 
     }
 
@@ -42,5 +43,5 @@ if __name__ == "__main__":
         level=logging.INFO, 
         format="%(asctime)s %(levelname)s %(name)s: %(message)s",
     )
-    jobs = fetch_jobs("spotify")
+    jobs = fetch_jobs("despegar")
     print(parse_job(jobs[0]))

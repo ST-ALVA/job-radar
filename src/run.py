@@ -61,7 +61,13 @@ if __name__ == "__main__":
 
     for job in matches:
         job["score"] = fit_score(job)
-    matches.sort(key=lambda job: job["score"], reverse = True)
+    matches.sort(key=lambda job: (job["score"], job["published_at"]), reverse = True)
 
     for job in matches:
-        print(f'{job["score"]}/3  {job["company"]:<20}  {job["title"]}    [{job["location"]}]')
+        print(f'{job["score"]}/3  {job["company"]:<20}  {job["title"]}    [{job["location"]}] -- {job["published_at"]}')
+
+    manual = [
+        c["company"] for c in load_companies()
+        if c["tier"] == "1" and c["ats"] not in ADAPTERS
+    ]
+    print(f"\nCheck by hand:", ", ".join(manual))
