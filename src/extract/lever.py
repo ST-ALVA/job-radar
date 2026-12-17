@@ -4,6 +4,8 @@ import requests
 import html
 from datetime import datetime, timezone
 
+from src.utils import strip_html
+
 logger = logging.getLogger(__name__)
 
 MAX_RETRIES = 3
@@ -29,13 +31,20 @@ def fetch_jobs(slug):
             time.sleep(2 ** attempt)
 
 def parse_job(raw):
+    sections = " ".join(
+        item["text"] + " " + strip_html(item["content"])
+        for item in raw.get("lists", [])
+    )
+    description = raw.get("descriptionPlain", "") + " " + sections + " " + raw.get("additionalPlain", "")
+
     return{
         "job_id": raw["id"], 
-        "title": html.unescape(raw["text"]), 
+        "title": html.unescape(html.unescape(raw["text"])), 
         "location": raw["categories"].get("location", ""), 
         "url": raw["hostedUrl"], 
         "published_at": datetime.fromtimestamp(raw["createdAt"] / 1000, tz=timezone.utc).date().isoformat(), 
         "is_remote": raw.get("workplaceType") == "remote", 
+        "description": description, 
     }
 
 if __name__ == "__main__":
@@ -44,4 +53,6 @@ if __name__ == "__main__":
         format="%(asctime)s %(levelname)s %(name)s: %(message)s",
     )
     jobs = fetch_jobs("despegar")
-    print(parse_job(jobs[0]))
+    job = parse_job(jobs[0])
+    print([item["text"] for item in jobs[0].get("lists", [])])
+    print(job["description"][-600:])

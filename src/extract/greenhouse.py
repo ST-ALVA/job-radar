@@ -3,12 +3,14 @@ import time
 import requests
 import html
 
+from src.utils import strip_html 
+
 logger = logging.getLogger(__name__)
 
 MAX_RETRIES = 3
 
 def fetch_jobs(slug):
-    url = f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"
+    url = f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true"
     for attempt in range(1, MAX_RETRIES + 1):
         try:
             logger.info("Fetching jobs for %s (attempt %d)", slug, attempt)
@@ -35,6 +37,7 @@ def parse_job(raw):
         "url": raw["absolute_url"], 
         "published_at": raw["first_published"][:10], 
         "is_remote": None, 
+        "description": strip_html(raw.get("content", "")), 
     }
 
 if __name__ == "__main__":
@@ -43,4 +46,6 @@ if __name__ == "__main__":
         format="%(asctime)s %(levelname)s %(name)s: %(message)s",
     )
     jobs = fetch_jobs("cloudbeds")
-    print(jobs[0]['title'])
+    job = parse_job(jobs[0])
+    print(job["title"])
+    print(job["description"][:300])

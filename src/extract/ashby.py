@@ -34,7 +34,8 @@ def parse_job(raw):
         "location": raw["location"], 
         "url": raw["jobUrl"], 
         "published_at": raw["publishedAt"][:10], 
-        "is_remote": raw.get("isRemote", False), 
+        "is_remote": raw.get("isRemote", False),
+        "description": raw.get("descriptionPlain", ""),  
     }
 
 if __name__ == "__main__":
@@ -42,5 +43,7 @@ if __name__ == "__main__":
         level=logging.INFO, 
         format="%(asctime)s %(levelname)s %(name)s: %(message)s",
     )
-    jobs = fetch_jobs("hopper")
-    print(jobs[0]['title'])
+    jobs = fetch_jobs("ElevenLabs")
+    job = parse_job(jobs[0])
+    print(job["title"])
+    print(job["description"][1500:2000])
