@@ -4,8 +4,10 @@ import logging
 from src.extract import greenhouse, lever, ashby
 
 from src.filter import matches_title
+from src.score import fit_score, remote_ok, level_ok
 
-from src.score import fit_score, remote_ok
+from datetime import date, timedelta
+
 
 ADAPTERS = {
     "greenhouse": greenhouse,
@@ -63,8 +65,22 @@ if __name__ == "__main__":
         job["score"] = fit_score(job)
     matches.sort(key=lambda job: (job["score"], job["published_at"]), reverse = True)
 
-    for job in matches:
-        print(f'{job["score"]}/3  {job["company"]:<20}  {job["title"]}    [{job["location"]}] -- {job["published_at"]}')
+    cutoff = (date.today() - timedelta(days=90)).isoformat()
+    
+    shortlist = [job for job in matches if remote_ok(job["location"], job["is_remote"])
+                 and level_ok(job["title"])
+                 and job["published_at"] >= cutoff]
+    print(f"\n{len(shortlist)} on your shortlist:")
+    for job in shortlist:
+        print(f'{job["score"]}/3  {job["company"]:<20}  {job["title"]}  -- {job["published_at"]}')
+        print(f'     {job["url"]}')
+
+    missed = [job for job in jobs if remote_ok(job["location"], job["is_remote"]) and not matches_title(job["title"])]
+    for job in missed:
+        print(f'{job["company"]:<20}  {job["title"]}')
+
+    # for job in matches:
+    #     print(f'{job["score"]}/3  {job["company"]:<20}  {job["title"]}    [{job["location"]}] -- {job["published_at"]}')
 
     manual = [
         c["company"] for c in load_companies()

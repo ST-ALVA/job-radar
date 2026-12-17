@@ -1,5 +1,5 @@
 TOO_SENIOR = [
-    "director", "head of", "vp", "vice president", "chief", "staff ", "principal"
+    "director", "head of", "vp", "vice president", "chief", "staff ", "principal", "senior", "supervisor", "manager",
 ]
 
 REMOTE_REGIONS = [

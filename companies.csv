@@ -1,117 +1,117 @@
 company,ats,slug,segment,region,tier
-Cloudbeds,greenhouse,cloudbeds,hospitality_tech,global,1
+Cloudbeds,greenhouse,cloudbeds,hospitality_tech,global,3
 AvantStay,kula,avantstay,vacation_rentals,us,1
 Adobe,workday,adobe.wd5/external_experienced,ai_tech,global,2
-Afterpay,greenhouse,block,fintech,au,2
+Afterpay,greenhouse,block,fintech,au,3
 Airtable,greenhouse,airtable,martech_saas,global,2
-Airwallex,ashby,airwallex,fintech,au,2
-Alpaca Trading,greenhouse,alpaca,fintech,global,2
+Airwallex,ashby,airwallex,fintech,au,3
+Alpaca Trading,greenhouse,alpaca,fintech,global,3
 Amazon,company_site,,ai_tech,global,2
 Amplitude,ashby,amplitude,martech_saas,global,2
-Anthropic,greenhouse,anthropic,ai_tech,global,1
+Anthropic,greenhouse,anthropic,ai_tech,global,2
 Apple,company_site,,ai_tech,global,2
 Atlassian,icims,globalcareers-atlassian,ai_tech,global,2
 Automattic,unknown,,ai_tech,global,1
-Bellroy,greenhouse,bellroy,dtc_retail,global,2
-Brainlabs,greenhouse,brainlabs,marketing_agency,global,1
+Bellroy,greenhouse,bellroy,dtc_retail,global,3
+Brainlabs,greenhouse,brainlabs,marketing_agency,global,3
 Braze,greenhouse,braze,martech_saas,global,2
 Canva,smartrecruiters,Canva,ai_tech,global,2
 Cartesia,ashby,cartesia,ai_tech,global,2
-Conversion Kings,company_site,,marketing_agency,au,2
+Conversion Kings,company_site,,marketing_agency,au,3
 CoreWeave,greenhouse,coreweave,ai_tech,global,2
-Croud,teamtailor,croud,marketing_agency,global,2
+Croud,teamtailor,croud,marketing_agency,global,3
 Crusoe,ashby,Crusoe,ai_tech,global,2
 Deel,ashby,deel,ai_tech,global,1
 Descript AI,greenhouse,descript,ai_tech,global,2
-ElevenLabs,ashby,elevenlabs,ai_tech,global,1
-Figma,greenhouse,figma,ai_tech,global,1
-FOX Agency,teamtailor,,marketing_agency,global,2
+ElevenLabs,ashby,elevenlabs,ai_tech,global,2
+Figma,greenhouse,figma,ai_tech,global,2
+FOX Agency,teamtailor,,marketing_agency,global,3
 GitLab,greenhouse,gitlab,ai_tech,global,1
-Goodway Group,greenhouse,goodwaygroup,marketing_agency,global,1
-Google,company_site,,ai_tech,global,1
+Goodway Group,greenhouse,goodwaygroup,marketing_agency,global,3
+Google,company_site,,ai_tech,global,2
 Hippocratic AI,ashby,Hippocratic AI,ai_tech,global,2
 Hostinger,ashby,hostinger,martech_saas,global,1
-Contentsquare,lever,contentsquare,martech_saas,global,1
+Contentsquare,lever,contentsquare,martech_saas,global,2
 Hugging Face,workable,huggingface,ai_tech,global,2
-Intuit,avature,,fintech,global,2
+Intuit,avature,,fintech,global,3
 Jasper AI,ashby,Jasper AI,ai_tech,global,2
-Jellyfish,ashby,jellyfishcareers,marketing_agency,global,2
-Kavout Analytics,unknown,,fintech,global,2
-Kearney,yello,kearney,consulting,global,2
+Jellyfish,ashby,jellyfishcareers,marketing_agency,global,3
+Kavout Analytics,unknown,,fintech,global,3
+Kearney,yello,kearney,consulting,global,3
 Kimi AI,company_site,,ai_tech,global,2
-KINNECT Group,scout_talent,kinnect,marketing_agency,au,2
+KINNECT Group,scout_talent,kinnect,marketing_agency,au,3
 Klaviyo,greenhouse,klaviyo,martech_saas,global,2
 Lambda,ashby,Lambda,ai_tech,global,2
 Legora (Stockholm),ashby,legora,ai_tech,global,2
-McKinsey,company_site,,consulting,global,2
-Media.Monks,greenhouse,monks,marketing_agency,global,2
-Megaphone Marketing,company_site,,marketing_agency,global,2
-Mistral AI (Paris),ashby,mistral.ai,ai_tech,global,1
+McKinsey,company_site,,consulting,global,3
+Media.Monks,greenhouse,monks,marketing_agency,global,3
+Megaphone Marketing,company_site,,marketing_agency,global,3
+Mistral AI (Paris),ashby,mistral.ai,ai_tech,global,2
 Mixpanel,greenhouse,mixpanel,martech_saas,global,2
-Mutinex,teamtailor,,martech_saas,au,1
+Mutinex,teamtailor,,martech_saas,au,2
 Nebius (Amsterdam),greenhouse,nebius,ai_tech,global,2
 Netflix,eightfold,,ai_tech,global,2
 Ninja Promo,company_site,,marketing_agency,global,1
-NoGood Agency,ashby,berma-llc-dba-nogood,marketing_agency,global,1
-NotCo,linkedin,the-not-co-,ai_tech,global,1
+NoGood Agency,ashby,berma-llc-dba-nogood,marketing_agency,global,3
+NotCo,linkedin,the-not-co-,ai_tech,global,2
 Notion,ashby,notion,martech_saas,global,2
-Novo Nordisk,sap_successfactors,,pharma_health,global,2
+Novo Nordisk,sap_successfactors,,pharma_health,global,3
 Nscale (UK),greenhouse,nscaleoperationsukltd,ai_tech,global,2
-Numerai,wellfound,numerai,fintech,au,2
-Nvidia,workday,nvidia.wd5/NVIDIAExternalCareerSite,ai_tech,global,1
+Numerai,wellfound,numerai,fintech,au,3
+Nvidia,workday,nvidia.wd5/NVIDIAExternalCareerSite,ai_tech,global,2
 OpenAI,ashby,openai,ai_tech,global,2
 Perplexity,ashby,perplexity,ai_tech,global,2
-Power Digital Marketing,greenhouse,powerdigitalmarketing,marketing_agency,global,1
+Power Digital Marketing,greenhouse,powerdigitalmarketing,marketing_agency,global,3
 Profound,ashby,profound,martech_saas,global,2
-Quantium,greenhouse,quantium,ai_tech,au,1
-Revolut,revolut_people,,fintech,global,1
+Quantium,greenhouse,quantium,ai_tech,au,2
+Revolut,revolut_people,,fintech,global,3
 Runway,ashby,runway,ai_tech,global,2
-Sanofi,workday,sanofi.wd3/SanofiCareers,pharma_health,global,2
-Soup Agency,unknown,,marketing_agency,au,2
-Sparro,company_site,,marketing_agency,au,2
+Sanofi,workday,sanofi.wd3/SanofiCareers,pharma_health,global,3
+Soup Agency,unknown,,marketing_agency,au,3
+Sparro,company_site,,marketing_agency,au,3
 Sprout Social,greenhouse,sproutsocial,martech_saas,global,2
 Tesla,company_site,,ai_tech,global,2
-The Folklore Agency,unknown,,marketing_agency,global,1
-The Thoughtful Agency,bamboohr,thethoughtfulagency,marketing_agency,au,2
+The Folklore Agency,unknown,,marketing_agency,global,3
+The Thoughtful Agency,bamboohr,thethoughtfulagency,marketing_agency,au,3
 Together AI,greenhouse,togetherai,ai_tech,global,2
 Toptal,lever,toptal,ai_tech,global,1
 TwelveLabs,ashby,twelve-labs,ai_tech,global,2
-VML (WPP),greenhouse,wundermanthompson,marketing_agency,global,2
-Web Profits,company_site,,marketing_agency,au,2
-Wise,smartrecruiters,Wise,fintech,global,2
+VML (WPP),greenhouse,wundermanthompson,marketing_agency,global,3
+Web Profits,company_site,,marketing_agency,au,3
+Wise,smartrecruiters,Wise,fintech,global,3
 xAI,unknown,,ai_tech,global,2
 Zapier,ashby,zapier,ai_tech,global,1
-Zip Co,greenhouse,zipcolimited,fintech,au,2
+Zip Co,greenhouse,zipcolimited,fintech,au,3
 Spotify,lever,spotify,ai_tech,global,2
-Guesty,comeet,guesty,hospitality_tech,global,2
-Mews,greenhouse,mewssystems,hospitality_tech,global,2
-Sonder,workday,sonder.wd1.myworkdayjobs.com/Join_Sonder,vacation_rentals,us,2
-Vacasa,greenhouse,vacasa,vacation_rentals,us,2
-GetYourGuide,ashby,getyourguide,travel_tech,global,1
+Guesty,comeet,guesty,hospitality_tech,global,3
+Mews,greenhouse,mewssystems,hospitality_tech,global,3
+Sonder,workday,sonder.wd1.myworkdayjobs.com/Join_Sonder,vacation_rentals,us,3
+Vacasa,greenhouse,vacasa,vacation_rentals,us,3
+GetYourGuide,ashby,getyourguide,travel_tech,global,3
 Airbnb,greenhouse,airbnb,travel_tech,global,2
-Hostaway,recruitee,hostaway,hospitality_tech,global,2
-Kasa,greenhouse,kasa,vacation_rentals,us,2
-Despegar,lever,despegar,travel_tech,latam,2
-SiteMinder,smartrecruiters,SiteMinder,hospitality_tech,global,2
-Hopper,ashby,hopper,travel_tech,global,2
-Hostfully,workable,hostfully,hospitality_tech,global,2
-Remote.com,greenhouse,remotecom,remote_first,global,2
-Doist,unknown,,remote_first,global,2
-Buffer,ashby,buffer,remote_first,global,2
-Webflow,greenhouse,webflow,remote_first,global,1
-Canonical,greenhouse,canonical,remote_first,global,2
-Wikimedia,greenhouse,wikimedia,remote_first,global,2
-DuckDuckGo,ashby,duck-duck-go,remote_first,global,2
-Coinbase,greenhouse,coinbase,remote_first,global,2
-Dropbox,greenhouse,dropbox,remote_first,global,2
-Grammarly,unknown,,remote_first,global,2
-Mozilla,greenhouse,mozilla,remote_first,global,2
-Kraken,ashby,kraken.com,remote_first,global,2
-Nubank,greenhouse,nubank,latam,latam,2
-Bitso,unknown,,latam,latam,2
-Clip,unknown,,latam,latam,2
-Kavak,lever,kavak,latam,latam,2
-Rappi,unknown,,latam,latam,2
-Stori,unknown,,latam,latam,2
-Konfio,unknown,,latam,latam,2
-Wizeline,unknown,,latam,latam,2
+Hostaway,recruitee,hostaway,hospitality_tech,global,3
+Kasa,greenhouse,kasa,vacation_rentals,us,3
+Despegar,lever,despegar,travel_tech,latam,3
+SiteMinder,smartrecruiters,SiteMinder,hospitality_tech,global,3
+Hopper,ashby,hopper,travel_tech,global,3
+Hostfully,workable,hostfully,hospitality_tech,global,3
+Remote.com,greenhouse,remotecom,remote_first,global,1
+Doist,unknown,,remote_first,global,1
+Buffer,ashby,buffer,remote_first,global,1
+Webflow,greenhouse,webflow,remote_first,global,3
+Canonical,greenhouse,canonical,remote_first,global,1
+Wikimedia,greenhouse,wikimedia,remote_first,global,1
+DuckDuckGo,ashby,duck-duck-go,remote_first,global,1
+Coinbase,greenhouse,coinbase,remote_first,global,3
+Dropbox,greenhouse,dropbox,remote_first,global,3
+Grammarly,unknown,,remote_first,global,3
+Mozilla,greenhouse,mozilla,remote_first,global,3
+Kraken,ashby,kraken.com,remote_first,global,1
+Nubank,greenhouse,nubank,latam,latam,3
+Bitso,unknown,,latam,latam,3
+Clip,unknown,,latam,latam,3
+Kavak,lever,kavak,latam,latam,3
+Rappi,unknown,,latam,latam,3
+Stori,unknown,,latam,latam,3
+Konfio,unknown,,latam,latam,3
+Wizeline,unknown,,latam,latam,3

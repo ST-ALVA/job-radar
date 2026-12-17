@@ -5,11 +5,18 @@ TARGET_TITLES = [
     "business intelligence",
     # marketing ops / CRM
     "lifecycle", "crm", "marketing technologist", "marketing operations",
-    "martech", "creative strategist",
+    "martech",
     # FDE-adjacent (customer-facing, technical, not pure engineering)
     "solutions analyst", "solutions consultant", "implementation",
     "deployment strategist", "customer success", "ai operations",
-    "technical account",
+    "technical account", "creative strateg",
+    "paid advertising",
+    "paid media",
+    "paid social",
+    "performance marketing",
+    "growth marketing",
+    "optimisation specialist",
+    "optimization specialist",
 ]
 
 EXCLUDE_TITLES = ["engineer", "accounting"]
