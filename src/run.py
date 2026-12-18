@@ -8,6 +8,9 @@ from src.score import fit_score, remote_ok, level_ok
 
 from datetime import date, timedelta
 
+from collections import Counter
+from src.skills import SKILLS
+
 
 ADAPTERS = {
     "greenhouse": greenhouse,
@@ -74,6 +77,18 @@ if __name__ == "__main__":
     for job in shortlist:
         print(f'{job["score"]}/3  {job["company"]:<20}  {job["title"]}  -- {job["published_at"]}')
         print(f'     {job["url"]}')
+
+    strong = [job for job in matches if job["score"] >= 2]
+
+    counts = Counter()
+    for job in strong:
+        text = job["description"].lower()
+        for skill in SKILLS:
+            if skill in text and skill not in job["company"].lower():
+                counts[skill] += 1
+    print(f"\nSkills across {len(strong)} strong matches:")
+    for skill, n in counts.most_common():
+        print(f"{n:>4}  {skill}")
 
     missed = [job for job in jobs if remote_ok(job["location"], job["is_remote"]) and not matches_title(job["title"])]
     for job in missed:
